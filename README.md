@@ -1,2 +1,2 @@
 # test
-Here we tesrt our first repo
+Here we test our first repo
